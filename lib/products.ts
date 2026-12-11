@@ -5,6 +5,14 @@ import perfume4 from "@/public/images/karis.jpeg";
 import perfume5 from "@/public/images/mosufbig.jpeg";
 import perfume6 from "@/public/images/mosufsmall.jpeg";
 import perfume7 from "@/public/images/vanillacrush.jpeg";
+import perfume8 from "@/public/images/ashantee.jpeg";
+import perfume9 from "@/public/images/bakarat.jpeg";
+import perfume10 from "@/public/images/dove.jpeg";
+import perfume11 from "@/public/images/freshoh.jpeg";
+import perfume12 from "@/public/images/storm.jpeg";
+import perfume13 from "@/public/images/penperfume.jpeg";
+import perfume14 from "@/public/images/naseem.jpeg";
+import perfume15 from "@/public/images/perfumeoil.jpeg";
 
 export type Product = {
   id: string;
@@ -22,6 +30,7 @@ export const categories = [
   { name: "Designer-Inspired", blurb: "Popular scents your customers keep asking for." },
   { name: "Gift Sets", blurb: "Beautifully packaged to gift your loved ones." },
   { name: "Mini & Travel Sizes", blurb: "Great starter stock for new resellers." },
+  {name: "Air Fresheners", blurb: "Long-lasting scents for your home or car."}
 ] as const;
 
 
@@ -77,7 +86,7 @@ export const products: Product[] = [
     category: "Arabian Perfumes",
     description: "A unisex oriental fragrance opening with grape and chocolate, settling into musk, oud and toffee.",
     image: perfume5.src,
-    price: "48,000 per dozen",
+    price: 48000,
     unit: "dozen"
   },
   {
@@ -86,7 +95,78 @@ export const products: Product[] = [
     category: "Mini & Travel Sizes",
     description: "The same sweet, oud-and-toffee unisex scent in a compact 25ml size. Great for starter stock.",
     image: perfume6.src,
-    price: "27,000 per dozen",
+    price: 27000,
     unit: "dozen"
   },
+  {
+    id: "8",
+    name: "Ashantee perfume 30ml",
+    category: "Arabian Perfumes",
+    description: "A bold, warm-spicy fragrance with tobacco, vanilla and amber. Made for evening wear.",
+    image: perfume8.src,
+    price: 23000,
+    unit: "dozen"
+  },
+  {
+    id: "9",
+    name: "Bakarat perfume 25ml",
+    category: "Arabian Perfumes",
+    description: "A luxurious, long-lasting Arabian fragrance with a rich blend of oud, rose and sandalwood.",
+    image: perfume9.src,
+    price: 24000,
+    unit: "dozen"
+  },
+  {
+    id: "10",
+    name: "Dove Body spray",
+    category: "Body Sprays & Mists",
+    description: "A gentle, refreshing body spray for everyday use.",
+    image: perfume10.src,
+    price: 48000,
+    unit: "dozen"
+  },
+  {
+    id: "11",
+    name: "Fresh Oh air freshener",
+    category: "Air Fresheners",
+    description: "A fresh, long-lasting air freshener for everyday use.",
+    image: perfume11.src,
+    price: 28000,
+    unit: "dozen"
+  },
+  {
+    id: "12",
+    name: "Storm elixir body spray",
+    category: "Arabian Perfumes",
+    description: "A fresh, invigorating body spray with a blend of citrus, floral and woody notes.",
+    image: perfume12.src,
+    price: 28500,
+    unit: "dozen"
+  }
+,{
+    id: "13",
+    name: "Pen Perfume",
+    category: "Mini & Travel Sizes",
+    description: "A compact, travel-friendly perfume for on-the-go fragrance.",
+    image: perfume13.src,
+    price: 1000,
+  },
+  {
+    id: "14",
+    name: "Naseem oil 24ml",
+    category: "Perfume Oils",
+    description: "A concentrated perfume oil with a rich, long-lasting scent.",
+    image: perfume14.src,
+    price: 40000,
+    unit: "dozen"
+  },
+  {
+    id: "15",
+    name: "Perfume Oil 3ml",
+    category: "Perfume Oils",
+    description: "A concentrated perfume oil with a rich, long-lasting scent.",
+    image: perfume15.src,
+    price: 3000,
+    unit: "dozen"
+  }
 ];

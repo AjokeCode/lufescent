@@ -15,11 +15,11 @@ export default function ShopPage() {
   return (
     <section className="py-16">
       <Container>
-        <SectionHeading
+       <SectionHeading
           eyebrow="Shop"
           title="Our wholesale collection"
-          text="Tap 'Order on WhatsApp' on any product to get wholesale pricing and minimum quantities."
-        />
+          text="Each price shows what it covers, whether per dozen or per piece. Tap 'Order on WhatsApp' on any product to confirm availability and place your order."
+/>
         <Suspense fallback={null}>
           <ProductGrid />
         </Suspense>
