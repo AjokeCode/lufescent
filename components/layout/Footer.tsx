@@ -50,7 +50,7 @@ export default function Footer() {
         </div>
       </Container>
       <div className="border-t border-cream/10 py-5 text-center text-xs text-cream/50">
-        © {new Date().getFullYear()} Lufescent. All rights reserved.
+        © 2026 Lufescent. All rights reserved.
       </div>
     </footer>
   );
