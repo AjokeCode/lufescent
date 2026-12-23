@@ -4,13 +4,16 @@ import { useState } from "react";
 import SaleForm from "@/components/admin/SaleForm";
 import { inputCls } from "@/components/admin/fields";
 import { useInventory } from "@/app/hooks/useInventory";
+import { useToday } from "@/app/hooks/useToday";
 import { voidSale } from "@/lib/admin/api";
-import { prettyDate, salesByDay, todayKey } from "@/lib/admin/stock";
+import { prettyDate, salesByDay } from "@/lib/admin/stock";
 import { formatPrice } from "@/lib/format";
 
 export default function SalesPage() {
   const { products, sales, loading, error, reload } = useInventory();
-  const [date, setDate] = useState(todayKey());
+  const today = useToday();
+  const [picked, setPicked] = useState("");
+  const date = picked || today; // defaults to today until you choose another day
 
   const days = salesByDay(sales).slice(0, 14);
   const daySales = sales.filter((s) => s.date === date);
@@ -47,7 +50,7 @@ export default function SalesPage() {
               {days.map((d) => (
                 <li key={d.date}>
                   <button
-                    onClick={() => setDate(d.date)}
+                    onClick={() => setPicked(d.date)}
                     className={`flex w-full items-center justify-between gap-3 py-3 text-left text-sm hover:text-gold ${d.date === date ? "text-gold" : ""}`}
                   >
                     <span>
@@ -65,10 +68,19 @@ export default function SalesPage() {
         <section className="rounded-2xl border border-espresso/10 bg-white p-6 lg:col-span-2">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
             <div>
-              <h2 className="font-serif text-xl font-semibold">Sales on {prettyDate(date)}</h2>
+              <h2 className="font-serif text-xl font-semibold">
+                Sales on {date ? prettyDate(date) : "..."}
+              </h2>
               <p className="text-sm text-espresso/60">Total: {formatPrice(dayRevenue)}</p>
             </div>
-            <input type="date" value={date} max={todayKey()} onChange={(e) => setDate(e.target.value)} aria-label="Choose date" className={`${inputCls} !w-auto`} />
+            <input
+              type="date"
+              value={date}
+              max={today}
+              onChange={(e) => setPicked(e.target.value)}
+              aria-label="Choose date"
+              className={`${inputCls} !w-auto`}
+            />
           </div>
 
           {daySales.length === 0 ? (
