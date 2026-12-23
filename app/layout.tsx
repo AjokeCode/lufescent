@@ -27,6 +27,7 @@ export const metadata: Metadata = {
     "perfume distributor Osogbo",
     "buy perfume in bulk",
     "Arabian perfumes wholesale",
+    "designer perfumes wholesale",
     "perfume oils wholesale",
     "Lufescent",
   ],
