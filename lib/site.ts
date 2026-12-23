@@ -3,7 +3,7 @@ export const siteConfig = {
   tagline: "Your wholesale connection to beautiful fragrances",
   description:
     "Lufescent is a wholesale perfume supplier and distributor in Osogbo, Osun State, Nigeria. Buy perfumes, perfume oils, body sprays and gift sets in bulk and delivered nationwide.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://lufescent.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://lufescent.shop",
   email: "lufescent@gmail.com",
   phoneDisplay: "0903 936 7997",
   phoneTel: "+2349039367997",

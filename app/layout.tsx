@@ -5,6 +5,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import WhatsAppFloat from "@/components/layout/WhatsAppFloat";
 import JsonLd from "@/components/ui/JsonLd";
+import PublicOnly from "@/components/layout/PublicOnly";
 import { siteConfig } from "@/lib/site";
 
 const cormorant = Cormorant_Garamond({
@@ -74,10 +75,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-white focus:p-3">
           Skip to content
         </a>
-        <Header />
+        <PublicOnly><Header /></PublicOnly>
         <main id="main">{children}</main>
-        <Footer />
-        <WhatsAppFloat />
+        <PublicOnly>
+          <Footer />
+          <WhatsAppFloat />
+        </PublicOnly>
       </body>
     </html>
   );
